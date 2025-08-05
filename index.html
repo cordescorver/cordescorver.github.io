@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <img src="https://guitarraviva.com/wp-content/uploads/elementor/thumbs/como-aprender-a-tocar-la-guitarra-desde-cero-r8sjh32rr9633tl4u32tjt8em571bum0rmdkr5fp7o.jpg"height= "300"
+    width= "1500" />
+    <h1>CONVERTIDOR DE ACORDES</h1>
+    <hr>
+    <h2>Aqui podras convertir los acordes de una cancion para cambiarlos de tonalidad</h2>
+    <p>La Tonalidad de la cancion en la que estas trabajando, ahora podras cambiarla obteniendo</p>
+    <p>asi las notas de esta con una nueva tonalidad</p>
+<div id="container">
+    <form action="convertir.php" method="POST">
+    <label for="chord">Acorde: </label>
+    <input type="text" id="chord" name="chord" placeholder="Acorde a transladar" required />
+    <br>
+    <label for="tono">¿Cuántos tonos va a moverse?</label>
+    <input type="number" id="tono" name="tonos" required />
+    <br>
+    <input type="submit" value="Convertir" />
+    </form>
+</body>
+</html>
